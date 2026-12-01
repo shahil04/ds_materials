@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Course Material Downloader",
+  "description": "Scrapes syllabus content and downloads materials into structured folders.",
+  "version": "1.0",
+  "permissions": ["downloads", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

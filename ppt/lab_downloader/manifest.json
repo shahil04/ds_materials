@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "lab Course Content Downloader",
+  "version": "1.0",
+  "description": "Scrapes and downloads syllabus materials into structured folders.",
+  "permissions": ["downloads", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
