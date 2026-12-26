@@ -175,3 +175,5 @@ This is the core of the daily work: calling models, getting structured output, t
 1. models, messages, system instructions, user/assistant roles, response objects, stop reasons, and usage metadata.
 2. APIs are stateless ,  maintain conversation history explicitly
 3. environment variables, .env files,
+4. streaming output
+5. LangChain fundamentals
