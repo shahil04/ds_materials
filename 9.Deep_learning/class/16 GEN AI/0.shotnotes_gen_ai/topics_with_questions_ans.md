@@ -16,21 +16,7 @@ quality / cost / latency trade-off of llm
 - The Context Window
 
 A context window is the amount of information an LLM can consider during a single interaction.
-It can contain:
-
-System instructions.
-
-Conversation history.
-
-User prompts.
-
-Documents and uploaded files.
-
-Examples.
-
-Tool outputs.
-
-Generated responses.
+System instructions.Conversation history.User prompts.Documents and uploaded,files.,Examples.,Tool outputs.,Generated responses.
 
 Example: When you upload a PDF and ask questions about it, the relevant document content and your questions occupy context.
 
@@ -169,11 +155,34 @@ This is the core of the daily work: calling models, getting structured output, t
 - single library for ALL LLM
 - Langchain (alternative LlamaIndex and Haystack lead for retrieval-heavy RAG, CrewAI and AutoGen fit multi-agent workflows, PydanticAI works well for minimal type-safe code, and Flowise is handy for visual building, DSPy as a more declarative approach)
 
+- https://sites.google.com/view/phase1-working-with-llm/full-page-embed?read_current=1 
+- https://sites.google.com/view/level-1-llm-101-interactive/full-page-embed?read_current=1 
 
 - **IN Langchain or LLM words and components**
 - code and concept 
 1. models, messages, system instructions, user/assistant roles, response objects, stop reasons, and usage metadata.
-2. APIs are stateless ,  maintain conversation history explicitly
+2. APIs are stateless , or maintain conversation history explicitly
 3. environment variables, .env files,
 4. streaming output
 5. LangChain fundamentals
+```
+https://docs.google.com/document/d/1wPxUlo13_hW_ks8qNP_ASghlPHJegTFClwUnUCJTNT4/edit
+
+
+**Langchain Curriculum:**
+Fundamentals: Components, Models, Prompts, Output Parsing, Runnables/LCEL, Chains, and Memory.
+RAG Applications: Document Loaders, Text Splitters, Embeddings, Vector DBs, Retrievers, and a hands-on project.
+AI Agents: Tools, Toolkits, Tool Calling, and building an agent from scratch.
+Best Practices: Use the latest version (e.g., v0.3), focus on concepts behind the scenes rather than copy-pasting code, and follow the 80/20 rule.
+
+https://shahil04.medium.com/generative-ai-using-langchain-genai-for-beginners-cswithshahil-class-1-5fa7d49745d2
+
+![](https://miro.medium.com/v2/resize:fit:498/format:webp/1*471P2fxxLJBgl9D4ZCWpzA.png)
+
+Part 2: RAG (Retrieval-Augmented Generation) Applications
+
+![](https://miro.medium.com/v2/resize:fit:576/format:webp/1*zR_wsK7SDML515ZGsAKFSA.png)
+
+Part 3: AI Agents
+![](https://miro.medium.com/v2/resize:fit:542/format:webp/1*zS5WDcKxDp6U9PofxX992g.png)
+```
